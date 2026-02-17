@@ -1,5 +1,5 @@
 # Run NekoBox (nekoray) as root
-To use the traffic splitting mechanism, tun mode must be run as root. This script implements a wrapper prepared for running nekoray (NekoBox) via pkexec.
+To use the traffic splitting mechanism, tun mode must be run as root. This script implements a wrapper prepared for running nekoray (NekoBox) https://github.com/MatsuriDayo/nekoray via pkexec.
 
 # Setup
 1. Install pkexec
@@ -10,7 +10,7 @@ To use the traffic splitting mechanism, tun mode must be run as root. This scrip
 6. Update shortcut or use pkexec your_vpn_name
 
 # Запуск NekoBox (nekoray) из под root
-Для работы механизма разделения трафика по процессам необходим запуск tun-режима от суперпользователя (root). Данный скрипт реализует обертку, подготовленную для запуска nekoray (NekoBox) через pkexec
+Для работы механизма разделения трафика по процессам необходим запуск tun-режима от суперпользователя (root). Данный скрипт реализует обертку, подготовленную для запуска nekoray (NekoBox) https://github.com/MatsuriDayo/nekoray через pkexec
 
 # Установка
 1. Установите пакет pkexec
